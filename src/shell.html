@@ -246,6 +246,7 @@ kbd { font-family: var(--f-lab); font-size: 10px; color: var(--paper); backgroun
 .big { font-size: 20px; padding: 12px 26px; background: #3a4a2a; border: 3px solid #7f9c55; cursor: pointer; box-shadow: 0 4px 0 #1b2a20; }
 .big:hover { background: #4a5e34; } .big:active { transform: translateY(2px); box-shadow: 0 2px 0 #1b2a20; }
 .ghost { font-size: 15px; padding: 10px 16px; background: rgba(16,24,20,.7); border: 2px solid #44574a; cursor: pointer; }
+a.ghost { display: grid; place-items: center; color: inherit; text-decoration: none; }
 #saveTxt { font-size: 14px; color: var(--muted); margin-top: -8px; }
 .pause-card { width: min(440px, 100%); }
 .pause-body { padding: 18px 20px 22px; display: grid; gap: 12px; }
@@ -474,7 +475,7 @@ body.touch #log { top: calc(216px + env(safe-area-inset-top, 0px)); bottom: auto
     <p class="t-sub">Gå stille gjennom en skog som aldri tar slutt. Les vinden, lokk på dyrene og vent på det rette skuddet.</p>
     <div id="loading">Tegner skogen …</div>
     <div id="mp"><label class="mp-name">Navnet ditt <input id="nameIn" maxlength="16" autocomplete="off" spellcheck="false"></label><div id="mpTxt" hidden></div></div>
-    <div id="titleBtns" hidden><button class="big" id="startBtn" type="button">Gå inn i skogen</button><button class="ghost" id="newBtn" type="button" hidden>Start på nytt</button></div>
+    <div id="titleBtns" hidden><button class="big" id="startBtn" type="button">Gå inn i skogen</button><button class="ghost" id="newBtn" type="button" hidden>Start på nytt</button><a class="ghost" href="https://gamecenter.grensesnitt-games.workers.dev/" data-matrix>Til gamecenter</a></div>
     <div id="saveTxt" hidden></div>
     <div class="t-keys">
       <div><kbd>WASD</kbd>Gå · <kbd>Mus</kbd>snu · <kbd>Shift</kbd>snik</div>
@@ -490,4 +491,6 @@ body.touch #log { top: calc(216px + env(safe-area-inset-top, 0px)); bottom: auto
     </div>
   </div>
 </div>
+<!-- gjør skjermen om til grønne tall på vei til gamecenter (lenker med data-matrix) -->
+<script src="https://gamecenter.grensesnitt-games.workers.dev/matrix.js" async></script>
 <!--SCRIPTS-->
